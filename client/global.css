@@ -1,0 +1,663 @@
+@import url("https://fonts.googleapis.com/css2?family=Sawarabi+Mincho&family=Cormorant+Garamond:wght@400;600&family=Orbitron:wght@400;700;900&family=Montserrat:wght@400;600;700&family=Zen+Dots&family=Noto+Color+Emoji&family=Twemoji+Mozilla&display=swap");
+@import "@fontsource/zen-dots";
+
+/* @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Orbitron:wght@400;700;900&display=swap'); */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+h2 {
+  margin: 0;
+}
+
+
+
+* {
+  font-family: "Zen Dots", "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", 
+    "Segoe UI Symbol", "Noto Color Emoji", sans-serif;
+}
+
+.emoji {
+  font-family: "Twemoji Mozilla", "Noto Color Emoji", "Apple Color Emoji", 
+    "Segoe UI Emoji", "Segoe UI Symbol" !important;
+  font-style: normal !important;
+  font-weight: normal !important;
+}
+
+.scrollbar-hidden {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  display: none !important; /* Chrome, Safari */
+}
+
+/* tr:nth-child(even){
+  background-color: red !important;
+} */
+
+.recharts-responsive-container > div {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.recharts-responsive-container > div > div > svg {
+  outline: none !important;
+}
+
+.MuiBox-root > div {
+  display: block !important;
+}
+
+.gradient_yellow {
+  background: linear-gradient(to right, #ebca24, #857214);
+}
+.gradient_yellow_profile {
+  background: linear-gradient(90deg, #ffea00 0%, #998c00 46.51%);
+}
+
+.gradient_red {
+  background: linear-gradient(to right, #e21313, #820e0e);
+}
+
+.MuiHeatmap-cell {
+  pointer-events: none !important;
+}
+
+.MuiBox-root.css-uwwqev {
+  tspan {
+    fill: white !important;
+    font-size: 1rem !important;
+  }
+}
+
+.MuiHeatmap-cell {
+  margin-bottom: 1rem !important;
+}
+
+.MuiBox-root.css-uwwqev > div:last-child {
+  display: none !important;
+}
+
+.MuiPopper-root > * {
+  /* background-color: black !important; */
+  background-color: #161616 !important;
+}
+
+.MuiChartsAxis-line {
+  display: none !important;
+}
+
+.MuiChartsTooltip-labelCell {
+  color: rgb(167 167 167 / var(--tw-text-opacity, 1)) !important;
+}
+
+.MuiChartsTooltip-valueCell {
+  color: white !important;
+}
+
+/* .tool-tip-line{
+  background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%) !important;
+} */
+
+.recharts-default-tooltip {
+  background-color: rgb(22 22 22 / var(--tw-bg-opacity, 1)) !important;
+  color: white !important;
+  border-radius: 1rem !important;
+  font-size: 10px;
+  display: block !important;
+  opacity: 1 !important;
+}
+
+/* document.addEventListener('mouseover', function(e) {
+  if (e.target.classList.contains('recharts-default-tooltip')) {
+      debugger; // Pauses here - now you can copy
+  }
+}); */
+
+/* Target all text elements inside the tooltip */
+.google-visualization-tooltip * {
+  color: #fff !important; /* White text color for all text */
+}
+/* .ddd{
+  background-image: url('/public/assets/Rectangle119.png');
+  background-position: center;
+  clip-path: polygon(21% 0, 91% 0, 100% 100%, 0% 100%);
+  background-size: cover;
+  width: 420px;
+  height: 300px;
+} */
+
+.recharts-responsive-container > * {
+  user-select: none !important;
+}
+
+html,
+body {
+  /* @apply font-sans; */
+  font-size: 16px !important;
+  zoom: 1 !important;
+  /* Default scrollbar for all elements */
+  scrollbar-width: thin !important;
+  scrollbar-color: #ffd700 #1a1a1a !important;
+}
+
+/* Global webkit scrollbar styles */
+* {
+  scrollbar-width: thin !important;
+  scrollbar-color: rgb(250 204 21 / 42%) #1a1a1a00 !important;
+}
+
+*::-webkit-scrollbar {
+  width: 12px !important;
+}
+
+*::-webkit-scrollbar-track {
+  background: linear-gradient(
+    180deg,
+    #000000 0%,
+    #1a1a1a 50%,
+    #000000 100%
+  ) !important;
+  border-radius: 6px !important;
+  border: 1px solid #333333 !important;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.8) !important;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #ffd700 0%,
+    #ffa500 30%,
+    #ff8c00 70%,
+    #b8860b 100%
+  ) !important;
+  border-radius: 6px !important;
+  border: 2px solid #000000 !important;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 -1px 0 rgba(0, 0, 0, 0.3) !important;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #ffff00 0%,
+    #ffd700 20%,
+    #ffa500 50%,
+    #ff8c00 80%,
+    #daa520 100%
+  ) !important;
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 -1px 0 rgba(0, 0, 0, 0.4) !important;
+  transform: scale(1.05);
+}
+
+*::-webkit-scrollbar-corner {
+  background: #1a1a1a !important;
+}
+
+.scrollbar-hidden {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-golden {
+  scrollbar-width: thin !important;
+  scrollbar-color: #ffd700 #1a1a1a !important;
+}
+
+.scrollbar-golden::-webkit-scrollbar {
+  width: 12px !important;
+}
+
+.scrollbar-golden::-webkit-scrollbar-track {
+  background: linear-gradient(
+    180deg,
+    #000000 0%,
+    #1a1a1a 50%,
+    #000000 100%
+  ) !important;
+  border-radius: 6px !important;
+  border: 1px solid #333333 !important;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.8) !important;
+}
+
+.scrollbar-golden::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #ffd700 0%,
+    #ffa500 30%,
+    #ff8c00 70%,
+    #b8860b 100%
+  ) !important;
+  border-radius: 6px !important;
+  border: 2px solid #000000 !important;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 -1px 0 rgba(0, 0, 0, 0.3) !important;
+}
+
+.scrollbar-golden::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #ffff00 0%,
+    #ffd700 20%,
+    #ffa500 50%,
+    #ff8c00 80%,
+    #daa520 100%
+  ) !important;
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 -1px 0 rgba(0, 0, 0, 0.4) !important;
+  transform: scale(1.05);
+}
+
+.scrollbar-golden::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(
+    180deg,
+    #b8860b 0%,
+    #daa520 50%,
+    #ffd700 100%
+  ) !important;
+  box-shadow: 0 0 6px rgba(255, 215, 0, 0.9), inset 0 2px 4px rgba(0, 0, 0, 0.5) !important;
+}
+
+.scrollbar-golden::-webkit-scrollbar-corner {
+  background: #1a1a1a !important;
+}
+
+/* Enhanced themed scrollbar for special areas */
+.scrollbar-arcade {
+  scrollbar-width: thin !important;
+  scrollbar-color: #ffd700 #000000 !important;
+}
+
+.scrollbar-arcade::-webkit-scrollbar {
+  width: 14px !important;
+}
+
+.scrollbar-arcade::-webkit-scrollbar-track {
+  background: linear-gradient(
+    45deg,
+    #000000 25%,
+    #1a1a1a 25%,
+    #1a1a1a 50%,
+    #000000 50%,
+    #000000 75%,
+    #1a1a1a 75%
+  ) !important;
+  background-size: 8px 8px !important;
+  border-radius: 7px !important;
+  border: 2px solid #ffd700 !important;
+  animation: scrollTrackGlow 2s ease-in-out infinite alternate;
+}
+
+.scrollbar-arcade::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #ffff00 0%,
+    #ffd700 25%,
+    #ffa500 50%,
+    #ff8c00 75%,
+    #b8860b 100%
+  ) !important;
+  border-radius: 7px !important;
+  border: 3px solid #000000 !important;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.8),
+    inset 0 2px 4px rgba(255, 255, 255, 0.4),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.4) !important;
+  animation: scrollThumbPulse 1.5s ease-in-out infinite;
+}
+
+.scrollbar-arcade::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #ffff33 0%,
+    #ffd700 20%,
+    #ffa500 40%,
+    #ff8c00 60%,
+    #ff6347 80%,
+    #b8860b 100%
+  ) !important;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 1), 0 0 30px rgba(255, 140, 0, 0.6),
+    inset 0 2px 6px rgba(255, 255, 255, 0.5),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.5) !important;
+  transform: scale(1.1);
+  animation: none;
+}
+
+.scrollbar-arcade::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(
+    180deg,
+    #b8860b 0%,
+    #daa520 30%,
+    #ffd700 70%,
+    #ffff00 100%
+  ) !important;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 1), inset 0 4px 8px rgba(0, 0, 0, 0.6) !important;
+  transform: scale(0.95);
+}
+
+@keyframes scrollTrackGlow {
+  0% {
+    border-color: #ffd700;
+    box-shadow: 0 0 5px rgba(255, 215, 0, 0.3);
+  }
+  100% {
+    border-color: #ffa500;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.5);
+  }
+}
+
+@keyframes scrollThumbPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.8),
+      inset 0 2px 4px rgba(255, 255, 255, 0.4),
+      inset 0 -2px 4px rgba(0, 0, 0, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(255, 215, 0, 1),
+      inset 0 2px 4px rgba(255, 255, 255, 0.5),
+      inset 0 -2px 4px rgba(0, 0, 0, 0.5);
+  }
+}
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --toastify-toast-width: 350px;
+    --toastify-toast-max-height: 80px;
+    --toastify-color-progress-light: linear-gradient(
+      to right,
+      #ebca24,
+      #857214
+    );
+
+    --background: 0 0% 100%;
+    --foreground: 2.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .bg-japanese-pattern {
+    background-image: radial-gradient(
+        circle at 20% 20%,
+        rgba(220, 38, 38, 0.1) 0%,
+        transparent 50%
+      ),
+      radial-gradient(
+        circle at 80% 80%,
+        rgba(220, 38, 38, 0.05) 0%,
+        transparent 50%
+      );
+  }
+
+  .bg-arcade-pattern {
+    background-image: repeating-linear-gradient(
+        45deg,
+        rgba(220, 38, 38, 0.1),
+        rgba(220, 38, 38, 0.1) 20px,
+        transparent 20px,
+        transparent 40px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        rgba(255, 255, 255, 0.05),
+        rgba(255, 255, 255, 0.05) 15px,
+        transparent 15px,
+        transparent 30px
+      );
+  }
+
+  .bg-space-stars {
+    background-image: radial-gradient(2px 2px at 20% 30%, #eee, transparent),
+      radial-gradient(2px 2px at 80% 20%, #fff, transparent),
+      radial-gradient(1px 1px at 30% 70%, #fff, transparent),
+      radial-gradient(1px 1px at 70% 80%, #fff, transparent),
+      radial-gradient(2px 2px at 60% 40%, #fff, transparent);
+  }
+}
+
+#root {
+  overflow: auto !important;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+  /* Force custom scrollbar on root */
+  scrollbar-width: thin !important;
+  scrollbar-color: #ffd700 #1a1a1a !important;
+}
+
+#root::-webkit-scrollbar {
+  width: 12px !important;
+}
+
+#root::-webkit-scrollbar-track {
+  background: linear-gradient(
+    180deg,
+    #000000 0%,
+    #1a1a1a 50%,
+    #000000 100%
+  ) !important;
+  border-radius: 6px !important;
+  border: 1px solid #333333 !important;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.8) !important;
+}
+
+#root::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #ffd700 0%,
+    #ffa500 30%,
+    #ff8c00 70%,
+    #b8860b 100%
+  ) !important;
+  border-radius: 6px !important;
+  border: 2px solid #000000 !important;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 -1px 0 rgba(0, 0, 0, 0.3) !important;
+}
+
+#root::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #ffff00 0%,
+    #ffd700 20%,
+    #ffa500 50%,
+    #ff8c00 80%,
+    #daa520 100%
+  ) !important;
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 -1px 0 rgba(0, 0, 0, 0.4) !important;
+  transform: scale(1.05);
+}
+
+/* ________ check-box _______ */
+
+label {
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  display: none;
+}
+
+input[type="checkbox"] + span:before {
+  width: 1.2rem;
+  height: 1.2rem;
+  border: 1.5px solid #f0f0f0;
+  content: "";
+  display: inline-block;
+  margin: 0 0px 0 0;
+  padding: 0;
+  vertical-align: top;
+  border-radius: 50%;
+}
+
+input[type="checkbox"]:checked + span:before {
+  background: #ebca24;
+  /* border: 1.5px solid #EBCA24; */
+  box-shadow: inset 0px 0px 0px 1px #fff;
+  color: #333;
+  content: "";
+  text-align: center;
+  border-radius: 50%;
+}
+
+input[type="checkbox"]:focus + span::before {
+  outline: 0;
+}
+
+/* ________ check-box _______ */
+
+
+
+
+/* Notification Panel Styles */
+
+.notif-panel {
+  position: absolute;
+  right: 0;
+  background: rgb(22 22 22 / var(--tw-bg-opacity, 1));
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  /* overflow: hidden; */
+  width: 30rem;
+  border: 1px solid rgb(55 65 81 / var(--tw-border-opacity, 1));
+  transform: translateY(0rem);
+  /* Initial hidden state */
+  clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+  opacity: 0;
+  transition: clip-path 0.35s ease, opacity 0.2s ease 0.3s,
+    transform 0.3s ease;
+}
+
+  /* Visible state */
+  .notif-panel.open {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    opacity: 1;
+    transform: translateY(2rem);
+  }
+
+
+  .search-panel, .avatar-panel{
+    transition: 0.3s ease all;
+  }
+
+  .search-panel.open, .avatar-panel.open, .matchSummary-panel.open{
+    clip-path: polygon(0 0, 100% 0%, 100% 100%, 0 100%, 0 49%);
+    opacity: 1;
+  }
+
+  .search-panel.close, .avatar-panel.close, .matchSummary-panel.close{
+    opacity: 0;
+    z-index: 0;
+    clip-path: polygon(100% 0, 100% 0%, 100% 100%, 100% 100%, 100% 54%);
+  }
+
+
+  /* .avatar-panel.open{
+
+  } */
+
+
+  .anychart-credits{
+    display: none !important;
+  }

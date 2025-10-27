@@ -1,0 +1,18 @@
+import './landing.css';
+
+export default function Infinite() {
+  return (
+    <div className='logos'>
+      <div className='logos-slide'>
+        {Array(20).fill('_play now_').map((text, i) => (
+          <h3 className="test" key={i}>{text}</h3>
+        ))}
+      </div>
+      <div className='logos-slide'>
+        {Array(20).fill('_play now_').map((text, i) => (
+          <h3 className="test" key={i}>{text}</h3>
+        ))}
+      </div>
+    </div>
+  );
+}

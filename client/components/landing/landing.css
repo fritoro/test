@@ -1,0 +1,587 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Armata&display=swap');
+
+/* Scope all landing page styles to .landing-container */
+.landing-container {
+  width: 100%;
+  min-height: 200vh; /* Ensure scrollable height */
+  overflow-x: hidden;
+}
+
+.landing-container * {
+  margin: 0;
+  padding: 0;
+  font-family: 'Zen Dots', sans-serif;
+  box-sizing: border-box;
+}
+
+.landing-container .main {
+  background-color: rgb(0, 0, 0);
+  width: 100vw;
+  height: 103vh;
+  position: relative;
+}
+
+.landing-container .title {
+  color: aliceblue;
+  user-select: none;
+  position: absolute;
+  top: 80%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  font-size: 9rem;
+  z-index: 1000;
+}
+
+.landing-container .logos {
+  width: 3%;
+  height: 90vh;
+  overflow: hidden;
+  position: fixed;
+  z-index: 1000;
+  left: 50px;
+  bottom: 0;
+  background-color: #dcc70a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.landing-container .logos-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: slide 30s linear infinite;
+}
+
+.landing-container .test {
+  user-select: none;
+  font-size: 30px;
+  color: #ffffff;
+  font-weight: bold;
+  transform: rotate(-90deg);
+  transform-origin: center;
+  margin: 100px 0;
+  white-space: nowrap;
+}
+
+.landing-container .claim-div {
+  position: absolute;
+  z-index: 1000;
+  right: 10px;
+  margin-right: 90px;
+  top: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.landing-container .claim-text {
+  color: #ffffff;
+  user-select: none;
+  max-width: 290px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.landing-container .claim-text1 {
+  color: #ffffff;
+  user-select: none;
+  padding-bottom: 30px;
+  font-size: 40px;
+}
+
+@keyframes slide {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+.landing-container .text2 {
+  user-select: none;
+  position: absolute;
+  z-index: 1000;
+  color: #ffffff;
+  bottom: 770px;
+  left: 300px;
+  width: 60vw;
+  font-size: 70px;
+}
+
+.landing-container .text3 {
+  user-select: none;
+  position: absolute;
+  z-index: 1000;
+  color: #ffffff;
+  bottom: 400px;
+  width: 20vw;
+  text-align: center;
+  left: 1000px;
+  font-size: 26px;
+}
+
+.landing-container .text4 {
+  user-select: none;
+  position: absolute;
+  z-index: 1000;
+  color: #ffffff;
+  bottom: 100px;
+  width: 15vw;
+  font-size: 26px;
+  text-align: center;
+  left:13%;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.landing-container .spinning-circle {
+  width: 300px;
+  height: 300px;
+  position: relative;
+}
+
+.landing-container .navbar {
+  z-index: 10000;
+  position: fixed;
+  width: 100vw;
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  align-items: center;
+  justify-content: space-around;
+  pointer-events: auto;
+}
+
+.landing-container .logo {
+  user-select: none ;
+  flex: 0.5;
+  font-size: 80px;
+  color: #ffffff;
+  text-align: left;
+  padding-left: 3rem;
+}
+
+.landing-container .elements {
+  left: 0;
+  padding-top: 37px;
+  flex: 2;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 10rem;
+  justify-content: center;
+}
+
+.landing-container .p-container{
+  height: 70%;
+  width: 20rem;
+  padding-right: 4rem;
+}
+
+.landing-container .play1 {
+  flex: 0.5;
+  clip-path: polygon( 0% 50%,100% 50%,90.26% 100%,10.714% 100%,0% 50%,100% 50%,89.286% 0%,9.74% 0%,0% 50%,100% 50% );
+  height: 75%;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing-container .play{
+  user-select: none;
+  width: 100%;
+  height: 100%;
+  background-color: #dcc70a;
+  border: #dcc70a;
+  color: #ffffff;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.landing-container .link{
+  user-select: none;
+  height: 100%;
+  color: #ffffff;
+  font-size: 25px;
+  text-decoration: none;
+}
+
+.landing-container .us {
+  height: 100vh;
+  position: relative;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+.landing-container .info {
+  display: flex;
+  position: absolute;
+  height: 350px;
+  top: 12rem;
+  padding: 20px;
+  width: 700px;
+  margin-left: 200px;
+  background-color: #393939;
+  border-radius: 25px;
+  gap: 20px;
+  z-index: 1200; /* keep description card upfront above ASCII */
+}
+
+.landing-container .morph {
+  right: 0;
+  width: 50%;
+  height: 100%;
+  border-radius: 15px;
+}
+
+.landing-container .user {
+  border-radius: 15px;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.landing-container .armata {
+  font-family: 'Armata', sans-serif !important;
+}
+
+.landing-container .info1 {
+  height: 80%;
+  border-radius: 20px;
+  color: #ffffff;
+  align-items: center;
+  text-align: center;
+  font-size: 19px;
+  user-select: none;
+  font-family: 'Armata', sans-serif !important;
+}
+
+.landing-container .xgen {
+  background-color:#FFE607;
+  height: 15%;
+  border-radius: 50px;
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.landing-container .inside {
+  width: 70%;
+  background-color: #000000;
+  border-radius: 25px;
+  color: #ffffff;
+  user-select: none;
+  height: 26px;
+  text-align: center;
+}
+
+.landing-container .x {
+  background-color: #000000;
+  width: 20%;
+  height: 100%;
+  user-select: none;
+  text-align: center;
+  color: #ffffff;
+  font-size: 20px;
+  border-radius: 100%;
+}
+
+.landing-container .start {
+  clip-path: polygon( 50% 0%,50% 0%,58.11% 0.127%,65.804% 0.496%,72.978% 1.085%,79.529% 1.876%,85.355% 2.848%,90.353% 3.981%,94.419% 5.255%,97.451% 6.65%,99.346% 8.146%,100% 9.723%,100% 9.723%,99.557% 11.021%,98.268% 12.268%,96.188% 13.45%,93.376% 14.559%,89.887% 15.583%,85.779% 16.51%,81.108% 17.33%,75.932% 18.032%,70.307% 18.604%,64.29% 19.037%,64.29% 100%,28.57% 100%,28.57% 18.506%,28.57% 18.506%,23.666% 17.985%,19.114% 17.365%,14.952% 16.653%,11.218% 15.857%,7.953% 14.983%,5.194% 14.04%,2.98% 13.035%,1.351% 11.975%,0.344% 10.869%,0% 9.723%,0% 9.723%,0.654% 8.146%,2.549% 6.65%,5.581% 5.255%,9.647% 3.981%,14.645% 2.848%,20.471% 1.876%,27.022% 1.085%,34.196% 0.496%,41.89% 0.127%,50% 0% );
+  background-color: #484848;
+  width: 1.5%;
+  height: 25%;
+}
+
+.landing-container .start-info {
+  user-select: none;
+  padding-left: 20px;
+  position: absolute;
+  width: 27%;
+  height: 10%;
+  top: 44%;
+  margin-left: 8%;
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.landing-container .date-info {
+  user-select: none;
+  color: white;
+  width: 100%;
+}
+
+.landing-container .start-date {
+  right: 10%;
+  width: 100%;
+  user-select: none;
+  padding-left: 60px;
+  color: #9D9D9D;
+}
+
+.landing-container .start1 {
+  clip-path: polygon( 50% 0%,50% 0%,58.11% 0.127%,65.804% 0.496%,72.978% 1.085%,79.529% 1.876%,85.355% 2.848%,90.353% 3.981%,94.419% 5.255%,97.451% 6.65%,99.346% 8.146%,100% 9.723%,100% 9.723%,99.557% 11.021%,98.268% 12.268%,96.188% 13.45%,93.376% 14.559%,89.887% 15.583%,85.779% 16.51%,81.108% 17.33%,75.932% 18.032%,70.307% 18.604%,64.29% 19.037%,64.29% 100%,28.57% 100%,28.57% 18.506%,28.57% 18.506%,23.666% 17.985%,19.114% 17.365%,14.952% 16.653%,11.218% 15.857%,7.953% 14.983%,5.194% 14.04%,2.98% 13.035%,1.351% 11.975%,0.344% 10.869%,0% 9.723%,0% 9.723%,0.654% 8.146%,2.549% 6.65%,5.581% 5.255%,9.647% 3.981%,14.645% 2.848%,20.471% 1.876%,27.022% 1.085%,34.196% 0.496%,41.89% 0.127%,50% 0% );
+  background-color: #ffffff;
+  width: 1.5%;
+  height: 25%;
+}
+
+.landing-container .start-info1 {
+  user-select: none;
+  padding-left: 30px;
+  position: absolute;
+  width: 27%;
+  height: 10%;
+  top: 52%;
+  margin-left: 7.5%;
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.landing-container .date-info1 {
+  user-select: none;
+  color: white;
+  width: 100%;
+}
+
+.landing-container .start-date1 {
+  user-select: none;
+  right: 10%;
+  width: 100%;
+  padding-left: 60px;
+  color: #9D9D9D;
+}
+
+.landing-container .container {
+  position: absolute;
+  width: 27%;
+  height: 7%;
+  top: 60%;
+  margin-left: 8%;
+}
+
+.landing-container .container2 {
+  display: flex;
+  gap: 2rem;
+  flex-direction: row;
+  display: flex;
+  justify-content: space-around;
+  padding-top: 15px;
+}
+
+.landing-container .first-role {
+  user-select: none;
+  background-color: #3E3E3E;
+  font-size: small;
+  color: #ffffff;
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 25px;
+}
+
+.landing-container .second-role {
+  user-select: none;
+  display: flex;
+  height: 35px;
+  font-size: small;
+  color: #ffffff;
+  align-items: center;
+  justify-content: center;
+  background-color: #3E3E3E;
+  width: 30%;
+  border-radius: 25px;
+  align-items: center;
+}
+
+.landing-container .first-role1 {
+  user-select: none;
+  background-color: #3E3E3E;
+  font-size: small;
+  display: flex;
+  color: #ffffff;
+  width: 10%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 25px;
+}
+
+.landing-container .second-role2 {
+  height: 35px;
+  font-size: small;
+  display: flex;
+  color: #ffffff;
+  text-align: center;
+  background-color: #3E3E3E;
+  width: 30%;
+  border-radius: 25px;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.landing-container .second-role3 {
+  height: 35px;
+  font-size: small;
+  color: #ffffff;
+  background-color: #3E3E3E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30%;
+  border-radius: 25px;
+  user-select: none;
+}
+
+.landing-container .name {
+  position: absolute;
+  width: 27%;
+  height: 20%;
+  top: 70%;
+  margin-left: 8%;
+}
+
+.landing-container .user-name {
+  user-select: none;
+  color: #ffffff;
+  height: 100%;
+  padding-top: 80px;
+  font-size: 70px;
+}
+
+.landing-container .svg-container {
+  position: absolute;
+  z-index: 900; /* below the description card but above ASCII */
+  background-color: #000000;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 450px;
+  height: 240px;
+  top: 75%;
+  left: 30%;
+  border-radius: 80px;
+  will-change: transform;
+  transition: transform 0.1s ease-out;
+}
+
+.landing-container .svg1 {
+  padding-top: 10%;
+}
+
+.landing-container .inverted {
+  clip-path: url("#clip");
+  width: 90%;
+  height: 95%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #393939;
+  aspect-ratio: 1 / 1;
+}
+
+.landing-container .clip-path {
+  width: 55%;
+  height: 80%;
+  position: absolute;
+  top: 14%;
+  left: 40%;
+  z-index: 500; /* keep mask/ASCII beneath description */
+  pointer-events: none; /* ensure no interaction/movement on mask area */
+  will-change: transform;
+  transition: transform 0.1s ease-out;
+}
+
+.landing-container .next {
+  background-color:#000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  position: absolute;
+  top: 72%;
+  right: 7%;
+  z-index: 1100; /* above ASCII and badge */
+  will-change: transform;
+}
+
+.landing-container .narrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #393939;
+  border-radius: 100%;
+  width: 70%;
+  height: 70%;
+  color: #ffffff;
+  user-select: none;
+  transition: transform 0.3s ease; 
+}
+
+.landing-container .narrow:hover{
+  transform: scale(1.1);
+}
+
+@keyframes rotate{
+  0%{
+    transform: rotate(0deg);
+  }
+  50%{
+    transform: rotate(180deg);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin1 {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.landing-container .animate-spin {
+  animation: spin1 5s linear infinite;
+}
+
+#output {
+  white-space: pre;
+  white-space-collapse: preserve;
+  text-wrap: wrap;
+  font-family: monospace;
+  font-size: 16px;
+  line-height: 16px;
+  max-width: calc(427px * 2.28);
+  color: #9a9a41;
+  user-select: none;
+}
+
+.landing-container .qr {
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}

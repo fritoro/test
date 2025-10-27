@@ -1,0 +1,144 @@
+services:
+  backend:
+    image: backend
+    build: ./server
+    container_name: backend
+    # ports:
+    #   - "3000:3000"
+    # environment:
+    #   - NODE_ENV=production
+    restart: always
+    volumes:
+      - ./server:/server
+      - /server/node_modules
+    env_file:
+      - .env
+    networks:
+      - nt
+
+  client:
+    image: client
+    build: ./client
+    container_name: client
+    # ports:
+    #   - "8080:8080"
+    environment:
+      - REACT_APP_API_URL=http://localhost:8080
+    restart: always
+    networks:
+      - nt
+    volumes:
+      - ./client:/client
+      - /client/node_modules  # Preserve container node_modules
+    # depends_on:
+    #   - backend
+
+  nginx:
+    image: nginx
+    build:
+      context: ./nginx
+      dockerfile: Dockerfile
+    container_name: nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    networks:
+      - nt
+    restart: always
+    # depends_on:
+    #   - backend
+    # volumes:
+      # - ./nginx/conf.d:/etc/nginx/conf.d
+    env_file:
+      - .env
+
+  prometheus:
+    image: prometheus
+    build:
+      context: ./monitor/prometheus
+      dockerfile: Dockerfile
+    container_name: prometheus
+    # ports:
+    #   - "9090:9090"
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--storage.tsdb.retention.time=200h'
+      - '--web.external-url=https://${HOST}/prometheus' 
+      - '--web.route-prefix=/'
+      - '--web.enable-lifecycle'
+    restart: always
+    volumes:
+      - prometheus_data:/prometheus
+    networks:
+      - nt
+
+  grafana:
+    image: grafana
+    build:
+      context: ./monitor/grafana
+      dockerfile: Dockerfile
+    container_name: grafana
+    # ports:
+    #   - "3001:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./monitor/grafana/provisioning:/etc/grafana/provisioning
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=admin123
+      - GF_SERVER_ROOT_URL=https://${HOST}/grafana
+      - GF_SERVER_SERVE_FROM_SUB_PATH=true
+    restart: always
+    networks:
+      - nt
+
+
+  node-exporter:
+    image: prom/node-exporter:v1.9.1
+    container_name: node-exporter
+    ports:
+      - "9100:9100"
+    volumes:
+      - /proc:/host/proc:ro
+      - /sys:/host/sys:ro
+      - /:/rootfs:ro
+    command:
+      - '--web.listen-address=:9100'
+      - '--path.procfs=/host/proc'
+      - '--path.rootfs=/rootfs'
+      - '--path.sysfs=/host/sys'
+      - '--collector.filesystem.mount-points-exclude=^/(sys|proc|dev|host|etc)($$|/)'
+    restart: always
+    networks:
+      - nt
+
+
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:v0.47.0
+    container_name: cadvisor
+    # ports:
+    #   - "8080:8080"
+    command:
+      - '--url_base_prefix=/cadvisor'
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:ro
+      - /sys:/sys:ro
+      - /var/lib/docker/:/var/lib/docker:ro
+      - /dev/disk/:/dev/disk:ro
+    privileged: true
+    devices:
+      - /dev/kmsg
+    restart: always
+    networks:
+      - nt
+
+volumes:
+  prometheus_data:
+  grafana_data:
+
+networks:
+  nt:
+    name: nt
+    driver: bridge
